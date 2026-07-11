@@ -3,9 +3,10 @@
 > 站有流量、后台数据也不难看，但询盘箱长草——大多数时候问题不在流量，在「接不住」。这是一份逐项打勾、改完就见效的自查清单。
 
 <p align="center">
+  <a href="https://github.com/sasharun/dulizhan-inquiry-checklist"><img src="https://img.shields.io/github/stars/sasharun/dulizhan-inquiry-checklist?style=social" alt="stars"></a>
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg">
   <img src="https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg">
-  <img src="https://img.shields.io/badge/last%20update-2026--06-blue.svg">
+  <img src="https://img.shields.io/badge/last%20update-2026--07-blue.svg">
 </p>
 
 ---
@@ -24,6 +25,12 @@
 
 > 这份清单我尽量写成「可以直接抄」的。看到觉得有用，点个 Star 收藏，下次改站直接对着打勾。
 
+**相关工具：**
+- 从零搭询盘站 → [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)（双语 + SEO + 表单接邮箱）
+- SEO 工具清单 → [awesome-waimao-seo](https://github.com/sasharun/awesome-waimao-seo)
+- 工厂站资源 → [awesome-gongchang-website](https://github.com/sasharun/awesome-gongchang-website)
+
+
 ---
 
 ## 目录
@@ -38,6 +45,7 @@
 - [速度专项｜慢 1 秒，漏一批人](#速度专项慢-1-秒漏一批人)
 - [总自查打分表](#总自查打分表)
 - [决策树：自己改，还是找人改？](#决策树自己改还是找人改)
+- [补充资源包](#补充资源包)
 - [数据来源](#数据来源)
 - [贡献](#贡献)
 - [License](#license)
@@ -297,6 +305,26 @@ B2B 采购是**理性决策**。他不是被你文案感动，是被你「看起
 
 ---
 
+## 补充资源包
+
+### 官方 / 稳定资源
+
+- [PageSpeed Insights](https://pagespeed.web.dev/) — 每次改版前后都跑一遍，尤其看移动端 LCP / INP / CLS。
+- [Cloudflare Turnstile Docs](https://developers.cloudflare.com/turnstile/) — 表单防垃圾的低打扰方案，适合询盘站优先考虑。
+- [Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — 排查“有页面但没流量”时的基础 SEO 对照表。
+- [W3C WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/) — 检查表单标签、按钮可点击、颜色对比和移动端可读性。
+
+### 可复制模板
+
+| 模板 | 直接复制的字段 |
+|---|---|
+| 询盘审计表 | URL、目标国家、流量来源、首屏主张、信任要素、CTA、表单字段、提交成功率、有效询盘数 |
+| 表单排障表 | 前端校验、附件大小、SMTP、垃圾拦截、自动回复、CRM 同步、失败日志、测试邮箱 |
+| 热图观察表 | 页面、观察周期、滚动深度、乱点区域、流失位置、CTA 点击率、下一步改动 |
+| 速度复盘表 | 页面、移动端分数、LCP、INP、CLS、最大资源、第三方脚本、优化动作、复测结果 |
+
+---
+
 ## 数据来源
 
 - **加载超 3 秒 → 53% 移动端访客放弃** / **加载 1→3 秒，跳出概率显著上升**：Google（Think with Google 移动端速度研究，DoubleClick / SOASTA 数据）。
@@ -321,6 +349,9 @@ B2B 采购是**理性决策**。他不是被你文案感动，是被你「看起
 ---
 
 ## 关于 & 服务
+
+可直接用的开源模板：[nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)
+
 
 这份清单是我把「为什么有流量没询盘」这个问题，按漏斗拆开后的实操版。**能自己对着改，就别花钱**；如果是表单/邮件/速度这类技术问题，或者整站老旧改不动，需要做**转化诊断**或**用 Next.js 重做**，可以找我聊聊——先诊断、后报价。
 
