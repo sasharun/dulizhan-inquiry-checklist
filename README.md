@@ -6,7 +6,7 @@
   <a href="https://github.com/sasharun/dulizhan-inquiry-checklist"><img src="https://img.shields.io/github/stars/sasharun/dulizhan-inquiry-checklist?style=social" alt="stars"></a>
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg">
   <img src="https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg">
-  <img src="https://img.shields.io/badge/last%20update-2026--07-blue.svg">
+  <img src="https://img.shields.io/badge/last%20update-2026--12-blue.svg">
 </p>
 
 ---
