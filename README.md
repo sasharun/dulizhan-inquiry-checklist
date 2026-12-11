@@ -11,7 +11,7 @@
 
 ---
 
-我是 **Gavin**，[模酷科技 ModalCube](https://modalcube.com) 的主理人，做全栈开发和外贸站这块，到现在交付了 50+ 个项目。
+我是 **Gavin**，[模酷科技 ModalCube](https://modalcube.com?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist) 的主理人，做全栈开发和外贸站这块，到现在交付了 50+ 个项目。
 
 我写这份清单，是因为同一句话我一年要听几十遍：
 
@@ -19,7 +19,7 @@
 
 绝大多数情况——**不是流量垃圾，是你的站接不住流量**。
 
-一个外贸/B2B 站，转化率（访客→询盘）常见区间大概是 **0.5%–2%**。同样一万个访客，0.5% 是 50 个询盘，2% 是 200 个，差了 4 倍。这 4 倍的差距，**几乎全在「接不住」这三个字上**——首页让人看不懂、产品页没说服力、联系入口藏太深、表单根本是坏的……流量都一样，是站把人漏光了。
+一个外贸/B2B 站，转化率（访客→询盘）常见区间大概是 **0.5%–2%**（我的经验值，行业差异大，仅作参考）。同样一万个访客，0.5% 是 50 个询盘，2% 是 200 个，差了 4 倍。这 4 倍的差距，**几乎全在「接不住」这三个字上**——首页让人看不懂、产品页没说服力、联系入口藏太深、表单根本是坏的……流量都一样，是站把人漏光了。
 
 所以别急着怪流量、急着加投放。先花 30 分钟，拿这份清单把自己的站从头到尾打一遍勾。**漏斗的每一层都有专门一节，每一项都告诉你「怎么自查 + 怎么改」。**
 
@@ -348,16 +348,20 @@ B2B 采购是**理性决策**。他不是被你文案感动，是被你「看起
 
 ---
 
-## 关于 & 服务
+## 🙋 需要人帮你做？
 
-可直接用的开源模板：[nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)
+这份清单能自己对着改，就别花钱。表单/邮件/速度这类技术问题、或整站老旧改不动，可以找我，先诊断、后报价。以下价格取自 [modalcube.com/jiage](https://modalcube.com/jiage?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist) 本次核对，均含税：
 
+| 需求 | 价格 | 说明 |
+|---|---|---|
+| 标准外贸站 | 15,000 元 | 交齐资料后约 4 周上线 |
+| 技术整改 | 3,800 元（一次性） | 在现有网站上处理收录、速度、canonical、sitemap 等，不重建 |
+| 谷歌 SEO 基础 | 2,000 元/月起 | 收录与技术巡检、标题内容优化、排名跟踪、月报 |
 
-这份清单是我把「为什么有流量没询盘」这个问题，按漏斗拆开后的实操版。**能自己对着改，就别花钱**；如果是表单/邮件/速度这类技术问题，或者整站老旧改不动，需要做**转化诊断**或**用 Next.js 重做**，可以找我聊聊——先诊断、后报价。
+- 🆓 免费自检：[modalcube.com/check](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist)
+- 📧 hello@modalcube.com　💬 微信：gav1nq　🌐 [联系我](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist)
 
-- 📧 邮箱：**xqi@live.com**
-- 💬 微信：**gav1nq**
-- 🌐 官网：**https://modalcube.com**
+可直接用的开源模板：[nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)；SEO 工具：[awesome-waimao-seo](https://github.com/sasharun/awesome-waimao-seo)
 
 <table align="center">
   <tr>
