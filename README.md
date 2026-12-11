@@ -359,7 +359,7 @@ B2B 采购是**理性决策**。他不是被你文案感动，是被你「看起
 | 谷歌 SEO 基础 | 2,000 元/月起 | 收录与技术巡检、标题内容优化、排名跟踪、月报 |
 
 - 🆓 免费自检：[modalcube.com/check](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist)
-- 📧 hello@modalcube.com　💬 微信：gav1nq　🌐 [联系我](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist)
+- 📧 qigaoxin@modalcube.com　💬 微信：gav1nq　🌐 [联系我](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=dulizhan-inquiry-checklist)
 
 可直接用的开源模板：[nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter)；SEO 工具：[awesome-waimao-seo](https://github.com/sasharun/awesome-waimao-seo)
 
